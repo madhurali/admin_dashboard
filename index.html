@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Management System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #2a9d8f;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background-color: #264653;
+            display: flex;
+            padding: 10px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 5px 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+        }
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            flex: 1 1 calc(25% - 20px);
+            padding: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            min-width: 200px;
+        }
+        .card h3 {
+            margin-top: 0;
+            color: #264653;
+        }
+        footer {
+            background-color: #264653;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Clinic Management System</h1>
+        <p>Manage branches, products, suppliers, inventory & patients</p>
+    </header>
+
+    <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Branches</a>
+        <a href="#">Products</a>
+        <a href="#">Suppliers</a>
+        <a href="#">Inventory</a>
+        <a href="#">Appointments</a>
+        <a href="#">Patients</a>
+    </nav>
+
+    <main>
+        <h2>Welcome to the Clinic Management Dashboard</h2>
+        <div class="card-container">
+            <div class="card">
+                <h3>Branches</h3>
+                <p>View and manage clinic branches.</p>
+            </div>
+            <div class="card">
+                <h3>Products</h3>
+                <p>Manage medicines and products.</p>
+            </div>
+            <div class="card">
+                <h3>Suppliers</h3>
+                <p>Track and manage suppliers.</p>
+            </div>
+            <div class="card">
+                <h3>Inventory</h3>
+                <p>Check and update stock levels.</p>
+            </div>
+            <div class="card">
+                <h3>Appointments</h3>
+                <p>Book and manage appointments.</p>
+            </div>
+            <div class="card">
+                <h3>Patients</h3>
+                <p>View and manage patient records.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2025 Clinic Management System | Designed for GitHub Pages</p>
+    </footer>
+
+</body>
+</html>
